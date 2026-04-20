@@ -4,7 +4,7 @@
 
 **Team Members:**  
 - Afra Aloufi  
-- Amnah Albrahim  
+- Amnah Albrahim 
 - Luluh Almogbil  
 
 ---
